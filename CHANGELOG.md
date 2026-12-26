@@ -5,6 +5,19 @@ All notable changes to NativeTransmission will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0](https://github.com/0xAuro/NativeTransmission/compare/v0.6.2...v0.7.0) (2026-12-26)
+
+
+### Features
+
+* **input:** add keyboard park key, mouse side buttons, soft throttle, and plane hold ([#79](https://github.com/0xAuro/NativeTransmission/issues/79)) ([632ec3d](https://github.com/0xAuro/NativeTransmission/commit/632ec3de338996c154fffbaca49443d4f4603cc4))
+
+
+### Bug Fixes
+
+* **prompt:** register CAR GAUGE via UI_PROMPT_SET_TEXT and VISE text_key ([#80](https://github.com/0xAuro/NativeTransmission/issues/80)) ([cc3015f](https://github.com/0xAuro/NativeTransmission/commit/cc3015f6d3b46954f6135b85be2158f73d6247f5))
+* resolve GameInputCreate when PE import directory is stubbed ([#76](https://github.com/0xAuro/NativeTransmission/issues/76)) ([911addd](https://github.com/0xAuro/NativeTransmission/commit/911addd5670af34486296220ba8adde606ee070e))
+
 ## [0.6.2](https://github.com/0xAuro/NativeTransmission/compare/v0.6.1...v0.6.2) (2026-12-25)
 
 
