@@ -10,13 +10,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Features
 
-* **input:** add keyboard park key, mouse side buttons, soft throttle, and plane hold ([#79](https://github.com/0xAuro/NativeTransmission/issues/79)) ([632ec3d](https://github.com/0xAuro/NativeTransmission/commit/632ec3de338996c154fffbaca49443d4f4603cc4))
+* Dedicated **Park** key on keyboard (`P` by default, rebindable in-game or in `NativeTransmission.ini`) ([#79](https://github.com/0xAuro/NativeTransmission/issues/79))
+* **Mouse button bindings** (`Mouse3` / `Mouse4` / `Mouse5`) for shifting gears or any keyboard action, plus fixed display names for `PgUp`, `PgDn`, `Num+`, `Num-`, and arrow keys ([#79](https://github.com/0xAuro/NativeTransmission/issues/79))
+* **Keyboard Soft Throttle** (optional, off by default in Pause Menu): tap/hold `W` for smooth partial-throttle cruising in lower gears without redlining, or double-tap `W` for full throttle ([#79](https://github.com/0xAuro/NativeTransmission/issues/79))
+* **Plane Throttle Hold** (optional, off by default in Pause Menu): lock aircraft throttle at a configurable preset speed (`30%`-`80%`) and double-tap throttle to return to normal control ([#79](https://github.com/0xAuro/NativeTransmission/issues/79))
 
 
 ### Bug Fixes
 
-* **prompt:** register CAR GAUGE via UI_PROMPT_SET_TEXT and VISE text_key ([#80](https://github.com/0xAuro/NativeTransmission/issues/80)) ([cc3015f](https://github.com/0xAuro/NativeTransmission/commit/cc3015f6d3b46954f6135b85be2158f73d6247f5))
-* resolve GameInputCreate when PE import directory is stubbed ([#76](https://github.com/0xAuro/NativeTransmission/issues/76)) ([911addd](https://github.com/0xAuro/NativeTransmission/commit/911addd5670af34486296220ba8adde606ee070e))
+* Fixed the **CAR GAUGE** button prompt not showing up on certain setups ([#80](https://github.com/0xAuro/NativeTransmission/issues/80))
+* Improved controller compatibility (including PlayStation 5 / DualSense controllers) so shifting, creep, and the RPM dial work reliably across more setups ([#76](https://github.com/0xAuro/NativeTransmission/issues/76))
 
 ## [0.6.2](https://github.com/0xAuro/NativeTransmission/compare/v0.6.1...v0.6.2) (2026-12-25)
 
